@@ -43,22 +43,9 @@ function Projects() {
                     
                     
             </div>
-            <div className="project-card">
-                <h3>PHP CRUD Admin Panel</h3>
-                     <p className="tech-stack"> HTML | CSS | JavaScript | PHP | MySQL </p>
-                    <div className="project-links">
-                <a
-                href="http://yachnacrud.great-site.net/php_crud_project/login.php"
-                target="_blank"
-
-                rel="noreferrer"
-                >
-                    Live Demo
-                </a>
-                      <a href="https://yachnacrud.great-site.net/php_crud_project" target="_blank" rel="noreferrer">GitHub</a>
-                    </div>
+    
                     
-            </div>
+            
                     </div>
         </section>
     );
