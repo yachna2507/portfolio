@@ -26,7 +26,7 @@ function Projects() {
                 <h3>MERN Ecommerce Dashboard</h3>
 
                 
-                
+             <p>Secure admin dashboard with register/login authentication to manage orders, products & users with live stats for total orders, revenue, delivered & cancelled orders, add/edit/delete orders, search and sales analytics charts.</p>   
 
         <p className="tech-stack">React | Node.js | MongoDB | Express</p>
         
@@ -43,7 +43,7 @@ function Projects() {
                 </div>
             <div className="project-card">
                 <h3> Shopify Admin Dashboard</h3>
-                
+                <p>Shopify Admin Dashboard integrated with Shopify API via Shopify Partners dummy store using access token, synced products & orders to MongoDB with live stats for total products, inventory & out-of-stock items, product search, quantity update, status change, delete and pagination.</p>
 
                      <p className="tech-stack">React | Node.js | MongoDB | Express | Shopify API</p>
                     <div className="project-links">
