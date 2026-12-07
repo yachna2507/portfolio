@@ -3,6 +3,23 @@ function Projects() {
         <section id="projects">
         <h2>Projects</h2>
         <div className="projects-grid">
+
+<div className="project-card">
+  <h3>Job Tracker - Full Stack App</h3>
+  <p>Track job applications with secure login, add/edit/delete jobs, filter by status & live dashboard analytics.</p>
+  <p className="tech-stack">React | Node.js | MongoDB | Express</p>
+  <div className="project-links">
+    <a
+      href="https://job-tracker-frontend-five-kappa.vercel.app/"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Live Demo
+    </a>
+    <a href="https://github.com/yachna2507/job-tracker" target="_blank" rel="noreferrer">GitHub</a>
+  </div>
+</div>
+        
             
             <div className="project-card">
 
