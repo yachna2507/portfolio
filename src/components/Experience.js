@@ -3,7 +3,7 @@ function Experience() {
         <section id="experience">
             <h2>Experience</h2>
             <div className="exp-card">
-                <h3>Shopify Operations Executives</h3>
+                <h3>Shopify Operations Executive</h3>
                 <p className="exp-company">Clouds Media Pvt. Ltd. | Remote</p>
         <ul>
         <li>Integrated Shopify Store API with custom MERN dashboard</li>
@@ -17,7 +17,7 @@ function Experience() {
                 <p className="exp-company">ATS Grid Pvt. Ltd. | Joomla framework</p>
         <ul>
         <li>Developed custom PHP/MySQL modules for Joomla CMS</li>
-        <li>Worked on client client website maintenance and feature development</li>
+        <li>Worked on client website maintenance and feature development</li>
         </ul>
             </div>
             <div className="exp-card">
