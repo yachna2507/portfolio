@@ -26,7 +26,7 @@ function Projects() {
                 <h3>MERN Ecommerce Dashboard</h3>
 
                 
-             <p>Secure admin dashboard with register/login authentication to manage orders, products & users with live stats for total orders, revenue, delivered & cancelled orders, add/edit/delete orders, search and sales analytics charts.</p>   
+             <p>MERN E-commerce Dashboard with login authentication to add orders using customer name, product name, price & quantity, search customers, edit/delete orders and update status to Pending / Delivered.</p>   
 
         <p className="tech-stack">React | Node.js | MongoDB | Express</p>
         
